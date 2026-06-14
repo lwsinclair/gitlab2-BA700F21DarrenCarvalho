@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "28fad013442a92fbab50a654c7f0c92429e39ca9",
+  "source_commit": "f9e2756cf5cbd73a197ed64e008e4902c21e346c",
+  "tier": "mock_data",
+  "notes": "Customer_Count.sql's two SELECTs (count(*) over customers; count(*) by gender with GROUP BY) wrapped in PROC SQL. customers table is external/undefined in the repo, so autoexec.sas supplies a 12-row mock with id+gender to satisfy the columns the queries read. Query logic unchanged; output: 12 total, F=7 M=5."
+}
